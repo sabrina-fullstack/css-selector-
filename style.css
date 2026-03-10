@@ -1,0 +1,23 @@
+p{color: black;
+    font-size: 20px;
+
+}
+.text-common{color: blue;}
+.text-special{color: green;
+font-weight: bold;}
+
+#main-title{color: darkred;
+text-align: center;}
+
+.fake-button {
+    display: inline-block;
+    background-color: #0078d4;
+    color: white;
+    padding:  20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+
+    .fake-button:hover {
+        background-color: #005fa3;
+    }
